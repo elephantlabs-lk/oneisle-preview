@@ -26,6 +26,16 @@
 <priority>0.8</priority>
 </url>
 <url>
+<loc>https://oneisle.co/location</loc>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://oneisle.co/book-a-viewing</loc>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
 <loc>https://oneisle.co/contact</loc>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
